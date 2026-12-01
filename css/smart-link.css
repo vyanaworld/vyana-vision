@@ -1,0 +1,337 @@
+/* =========================================================
+   VYANA VISION — Reusable Smart Link
+   Uses variables and base typography from css/style.css
+   ========================================================= */
+
+.smart-link-page {
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 18% 8%, rgba(138, 46, 255, 0.18), transparent 28%),
+    radial-gradient(circle at 82% 18%, rgba(0, 200, 255, 0.11), transparent 24%),
+    linear-gradient(180deg, #020207 0%, #070313 52%, #020207 100%);
+}
+
+.smart-link-shell {
+  position: relative;
+  isolation: isolate;
+  width: min(760px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 34px 0 42px;
+  text-align: center;
+}
+
+.smart-link-shell::before {
+  content: "";
+  position: fixed;
+  inset: auto 50% 12%;
+  z-index: -1;
+  width: min(620px, 86vw);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: rgba(111, 35, 255, 0.09);
+  filter: blur(110px);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.smart-brand,
+.smart-brand:visited {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-white);
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-shadow:
+    0 0 10px rgba(185, 72, 255, 0.68),
+    0 0 18px rgba(47, 118, 255, 0.38);
+}
+
+.smart-brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  border: 1px solid rgba(182, 108, 255, 0.7);
+  border-radius: 50%;
+  background: rgba(7, 4, 20, 0.66);
+  font-size: 18px;
+  letter-spacing: 0;
+  box-shadow:
+    inset 0 0 12px rgba(255, 255, 255, 0.04),
+    0 0 18px rgba(138, 46, 255, 0.35);
+}
+
+.smart-hero {
+  padding: 66px 0 34px;
+}
+
+.smart-eyebrow,
+.smart-section-label {
+  color: var(--color-violet);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.smart-title {
+  max-width: 700px;
+  margin: 16px auto 18px;
+  color: var(--color-white);
+  font-size: clamp(42px, 8vw, 82px);
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: -2px;
+  text-wrap: balance;
+  text-shadow:
+    0 0 28px rgba(138, 46, 255, 0.18);
+}
+
+.smart-subtitle {
+  max-width: 560px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.66);
+  font-size: clamp(15px, 2vw, 19px);
+  line-height: 1.65;
+}
+
+.smart-cover-wrap {
+  position: relative;
+  width: min(520px, 100%);
+  margin: 12px auto 54px;
+}
+
+.smart-cover-wrap::before {
+  content: "";
+  position: absolute;
+  inset: -18px;
+  z-index: -1;
+  border-radius: 34px;
+  background:
+    radial-gradient(circle, rgba(154, 61, 255, 0.22), transparent 64%);
+  filter: blur(24px);
+}
+
+.smart-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 1px solid rgba(182, 108, 255, 0.17);
+  border-radius: 26px;
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.56),
+    0 0 32px rgba(138, 46, 255, 0.12),
+    0 0 42px rgba(0, 200, 255, 0.06);
+}
+
+.smart-cover-fallback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 1;
+  padding: 36px;
+  border: 1px solid rgba(182, 108, 255, 0.2);
+  border-radius: 26px;
+  background:
+    radial-gradient(circle at 50% 38%, rgba(138, 46, 255, 0.27), transparent 34%),
+    linear-gradient(135deg, #0b0618, #020207 62%);
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.56),
+    0 0 32px rgba(138, 46, 255, 0.14);
+}
+
+.smart-cover-fallback-mark {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: clamp(80px, 22vw, 150px);
+  font-weight: 600;
+  line-height: 0.8;
+  text-shadow:
+    0 0 28px rgba(182, 108, 255, 0.7),
+    0 0 50px rgba(0, 200, 255, 0.3);
+}
+
+.smart-cover-fallback-title {
+  margin-top: 40px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: clamp(20px, 4vw, 30px);
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.smart-section {
+  margin-top: 52px;
+}
+
+.smart-link-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  width: min(620px, 100%);
+  margin: 22px auto 0;
+}
+
+.smart-link-button,
+.smart-link-button:visited {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 58px;
+  padding: 14px 18px;
+  border: 1px solid rgba(182, 108, 255, 0.28);
+  border-radius: 18px;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(138, 46, 255, 0.12),
+      rgba(0, 200, 255, 0.055)
+    );
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-align: left;
+  box-shadow:
+    inset 0 0 16px rgba(255, 255, 255, 0.025),
+    0 0 18px rgba(138, 46, 255, 0.08);
+  transition:
+    transform var(--transition-fast),
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.smart-link-button::after {
+  content: "↗";
+  color: rgba(0, 200, 255, 0.7);
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.smart-link-button:hover,
+.smart-link-button:focus-visible {
+  transform: translateY(-2px);
+  border-color: rgba(0, 200, 255, 0.5);
+  box-shadow:
+    0 0 20px rgba(138, 46, 255, 0.2),
+    0 0 28px rgba(0, 200, 255, 0.08);
+}
+
+.smart-watch-grid .smart-link-button {
+  align-items: flex-start;
+  min-height: 66px;
+  line-height: 1.35;
+}
+
+.smart-empty-note {
+  max-width: 520px;
+  margin: 20px auto 0;
+  color: rgba(255, 255, 255, 0.38);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.smart-footer {
+  margin-top: 76px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(182, 108, 255, 0.12);
+}
+
+.smart-footer-motto {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.smart-socials {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 18px;
+  margin-top: 22px;
+}
+
+.smart-socials a,
+.smart-socials a:visited {
+  color: rgba(255, 255, 255, 0.62);
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 0.8px;
+  transition:
+    color var(--transition-fast),
+    text-shadow var(--transition-fast);
+}
+
+.smart-socials a:hover,
+.smart-socials a:focus-visible {
+  color: var(--color-white);
+  text-shadow: 0 0 10px rgba(138, 46, 255, 0.5);
+}
+
+.smart-copyright {
+  margin-top: 22px;
+  color: rgba(255, 255, 255, 0.32);
+  font-size: 10px;
+}
+
+@media (max-width: 620px) {
+  .smart-link-shell {
+    width: min(100% - 26px, 760px);
+    padding-top: 22px;
+  }
+
+  .smart-brand {
+    font-size: 13px;
+    letter-spacing: 2.4px;
+  }
+
+  .smart-hero {
+    padding: 54px 0 28px;
+  }
+
+  .smart-title {
+    font-size: clamp(40px, 13vw, 62px);
+    letter-spacing: -1.5px;
+  }
+
+  .smart-cover-wrap {
+    margin-bottom: 44px;
+  }
+
+  .smart-cover,
+  .smart-cover-fallback {
+    border-radius: 22px;
+  }
+
+  .smart-link-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .smart-link-button {
+    min-height: 56px;
+  }
+
+  .smart-section {
+    margin-top: 44px;
+  }
+
+  .smart-footer {
+    margin-top: 64px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .smart-link-button {
+    transition: none;
+  }
+}
